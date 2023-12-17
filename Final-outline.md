@@ -51,3 +51,5 @@ A. User Interface
 B. Navigation
 1. Intuitive flow for users to configure game settings.
 2. Considerations for user feedback and guidance.
+
+https://github.com/RoderickB713/Spades-App/commit/83d2556653d541825093af935c86a8837863e796#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5
